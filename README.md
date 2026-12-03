@@ -1,12 +1,16 @@
 # AI & Automation Portfolio
 
-Selected projects by **Karrim Ashraf**, freelance AI & automation developer. This is a selection of builds, not the full list. Workflow exports are in the [`workflows`](workflows) folder with credentials, personal data and IDs removed. Replace the placeholders (for example `YOUR_SHEET_ID`) and connect your own credentials in n8n before importing.
+Selected projects by **Karrim Ashraf**, junior full-stack and AI automation developer based in Mansoura, Egypt. Available for full-time remote work.
+
+**Stack:** n8n, GoHighLevel, OpenAI API, Pinecone, MCP, Flutter, Supabase, PostgreSQL, REST APIs, SQL
+
+This is a selection of builds, not the full list. Workflow exports are in the [`workflows`](workflows) folder with credentials, personal data and IDs removed. Replace the placeholders (for example `YOUR_SHEET_ID`) and connect your own credentials in n8n before importing.
 
 ## Experience
 
 **Freelance AI & Automation Developer**, Self-employed, June 2025 to present (remote)
 
-Freelance developer building AI automation systems end to end with n8n: multi-agent assistants inside WhatsApp, Telegram and Facebook Messenger (text, voice and images in; replies in the same form), with an orchestrator and specialist sub-agents for email, calendar, web search and posting. Tools are exposed as MCP servers. The two projects listed first are the sales intelligence system and KAVYRO. Other builds include a RAG assistant with a synced vector index, and WhatsApp ordering and FAQ bots with Google Sheets and lead capture.
+Freelance developer building AI automation systems end to end with n8n: multi-agent assistants inside WhatsApp, Telegram and Facebook Messenger (text, voice and images in; replies in the same form), with an orchestrator and specialist sub-agents for email, calendar, web search and posting. Tools are exposed as MCP servers. The two projects listed first are the sales intelligence system and KAVYRO. Other builds include a RAG assistant with a synced vector index, and WhatsApp ordering and FAQ bots with Google Sheets and lead capture. Also worked hands-on with GoHighLevel for software and marketing companies.
 
 ## Projects
 
@@ -63,3 +67,7 @@ Workflows: [`25`](workflows/25_Smart_Chatbot_For_Companies.json), [`26`](workflo
 ## Skills
 
 Telegram, Evolution API, Facebook Messenger, OpenAI API, Pinecone, RAG, Model Context Protocol (MCP), WhatsApp, Speech Recognition, Google Sheets, AI Workflow Automation, AI Agents, Multi-agent Systems, Database Integration, Multi-Tenant SaaS, RBAC, REST APIs, SQL, Dart, Flutter, Supabase, PostgreSQL, n8n.
+
+## Contact
+
+LinkedIn: https://www.linkedin.com/in/karrim-ashraf-86043a43a
