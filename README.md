@@ -70,4 +70,4 @@ Telegram, Evolution API, Facebook Messenger, OpenAI API, Pinecone, RAG, Model Co
 
 ## Contact
 
-LinkedIn: https://www.linkedin.com/in/karrim-ashraf-86043a43a
+LinkedIn: https://www.linkedin.com/in/karrim-ashraf
