@@ -1,6 +1,6 @@
 # AI & Automation Portfolio
 
-Selected projects by **Karrim Ashraf**, junior full-stack and AI automation developer based in Mansoura, Egypt. Available for full-time remote work.
+Selected projects by **Karrim Ashraf**, full-stack and AI automation developer based in Mansoura, Egypt. Available for full-time remote work.
 
 **Stack:** n8n, GoHighLevel, OpenAI API, Pinecone, MCP, Flutter, Supabase, PostgreSQL, REST APIs, SQL
 
@@ -70,4 +70,4 @@ Telegram, Evolution API, Facebook Messenger, OpenAI API, Pinecone, RAG, Model Co
 
 ## Contact
 
-LinkedIn: https://www.linkedin.com/in/karrim-ashraf
+LinkedIn: https://www.linkedin.com/in/karrim-ashraf/
